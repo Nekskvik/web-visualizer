@@ -32,8 +32,8 @@
       'filter.all': 'All Work',
       'filter.med_n_beauty': 'Medicine & beauty',
       'filter.commerce': 'E‑Commerce',
-      'filter.b2b': 'B2B',
-      'filter.personal': 'Personal Templates (not online)',
+      'filter.b2b_b2c': 'B2B & B2C',
+      'filter.personal': 'Personal Templates',
 
       'project.1.title': 'Lux Boutique',
       'project.1.cat': 'E‑Commerce',
@@ -44,11 +44,11 @@
       'project.3.title': 'Dlaser cosmetology',
       'project.3.cat': 'Medicine & beauty',
 
-      /* 'project.4.title': 'Orbital',
-      'project.4.cat': '3D / WebGL', */
+      'project.4.title': 'MRT diagnostics',
+      'project.4.cat': 'Medicine & beauty',
 
       'project.5.title': 'Disinfection',
-      'project.5.cat': 'B2B',
+      'project.5.cat': 'B2B & B2C',
 
       'project.6.title': 'MagiCosmo',
       'project.6.cat': 'Medicine & beauty',
@@ -60,6 +60,42 @@
       'project.8.cat': 'Personal Template',
 
       'project.9.cat': 'Personal Template',
+
+      'project.10.title': 'Odd art',
+      'project.10.cat': 'Personal Template',
+
+      'project.11.title': 'Financial Freedom',
+      'project.11.cat': 'B2B & B2C',
+
+      'project.12.title': 'Performance',
+      'project.12.cat': 'B2B & B2C',
+
+      'project.13.title': 'Seventh Heaven',
+      'project.13.cat': 'B2B & B2C',
+
+      'project.14.title': '3 GENERATIONS',
+      'project.14.cat': 'B2B & B2C',
+
+      'project.15.title': 'Ecograss',
+      'project.15.cat': 'B2B & B2C',
+
+      'project.16.title': 'Style curtains',
+      'project.16.cat': 'B2B & B2C',
+
+      'project.17.title': 'iconicolor',
+      'project.17.cat': 'B2B & B2C',
+
+      'project.18.title': 'Dental Stars',
+      'project.18.cat': 'Medicine & beauty',
+
+      'project.19.title': 'First Metal',
+      'project.19.cat': 'B2B & B2C',
+
+      'project.20.title': 'CWA',
+      'project.20.cat': 'B2B & B2C',
+
+      'project.21.title': 'Aura Logistic',
+      'project.21.cat': 'B2B & B2C',
 
       'count.title': 'Total',
 
@@ -90,7 +126,7 @@
       'hero.meta.available': 'Открыт для проектов',
       'hero.title.1': 'Цифровой',
       'hero.title.2': 'визуализатор',
-      'hero.title.3': 'и креатор.',
+      'hero.title.3': 'и создатель.',
       'hero.desc': 'Я - <strong>Артём</strong>, full-stack разработчик, создающий иммерсивные цифровые продукты для брендов, которые хотят быть заметными.',
       'hero.scroll': 'Листайте ниже для изучения портфолио',
 
@@ -107,8 +143,8 @@
       'filter.all': 'Все работы',
       'filter.med_n_beauty': 'Медицина & бьюти',
       'filter.commerce': 'Интернет магазины',
-      'filter.b2b': 'B2B',
-      'filter.personal': 'Личные проекты (не онлайн)',
+      'filter.b2b_b2c': 'B2B & B2C',
+      'filter.personal': 'Личные проекты',
 
       'project.1.title': 'Lux Boutique',
       'project.1.cat': 'Интернет магазины',
@@ -119,11 +155,11 @@
       'project.3.title': 'Dlaser аппараты для косметологий',
       'project.3.cat': 'Медицина & красота',
 
-      /*'project.4.title': 'Orbital',
-      'project.4.cat': '3D / WebGL', */
+      'project.4.title': 'МРН диагностика',
+      'project.4.cat': 'Медицина & красота',
 
       'project.5.title': 'Центр Дезинфекции',
-      'project.5.cat': 'B2B',
+      'project.5.cat': 'B2B  & B2C',
 
       'project.6.title': 'MagiCosmo',
       'project.6.cat': 'Медицина & красота',
@@ -135,6 +171,42 @@
       'project.8.cat': 'Личные проекты',
 
       'project.9.cat': 'Личные проекты',
+
+      'project.10.title': 'Odd art',
+      'project.10.cat': 'Личные проекты',
+
+      'project.11.title': 'ФинСвобода',
+      'project.11.cat': 'B2B & B2C',
+
+      'project.12.title': 'Performance',
+      'project.12.cat': 'B2B & B2C',
+
+      'project.13.title': 'Седьмое небо',
+      'project.13.cat': 'B2B & B2C',
+
+      'project.14.title': '3 ПОКОЛЕНИЯ',
+      'project.14.cat': 'B2B & B2C',
+
+      'project.15.title': 'Ecograss',
+      'project.15.cat': 'B2B & B2C',
+
+      'project.16.title': 'Стильные шторы',
+      'project.16.cat': 'B2B & B2C',
+
+      'project.17.title': 'iconicolor',
+      'project.17.cat': 'B2B & B2C',
+
+      'project.18.title': 'Старсдентал',
+      'project.18.cat': 'Медицина & красота',
+
+      'project.19.title': 'Сталь трейд',
+      'project.19.cat': 'B2B & B2C',
+
+      'project.20.title': 'CWA',
+      'project.20.cat': 'B2B & B2C',
+
+      'project.21.title': 'Аура Логистик',
+      'project.21.cat': 'B2B & B2C',
 
       'count.title': 'Количество',
 
